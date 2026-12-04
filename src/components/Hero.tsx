@@ -5,7 +5,6 @@ import dynamic from "next/dynamic";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ArrowRight } from "lucide-react";
-import Link from "next/link";
 import { NeuralNetworkFallback } from "./NeuralNetwork3D";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -113,19 +112,28 @@ export function Hero() {
 
           {/* CTA */}
           <div className="hero-cta flex flex-wrap items-center gap-2 sm:gap-1.5">
-            <Link
-              href="#join"
-              className="inline-flex items-center gap-2 sm:gap-3 px-4 sm:px-5 py-3.5 sm:py-4 bg-on-night text-ink font-mono text-[12px] sm:text-[13px] tracking-wider uppercase rounded-[10px] hover:bg-on-night/90 transition-colors"
+            <button
+              data-tally-open="jeQVY4"
+              data-tally-layout="modal"
+              data-tally-width="400"
+              data-tally-align-left="1"
+              data-tally-overlay="1"
+              data-tally-emoji-animation="none"
+              className="inline-flex items-center gap-2 sm:gap-3 px-4 sm:px-5 py-3.5 sm:py-4 bg-on-night text-ink font-mono text-[12px] sm:text-[13px] tracking-wider uppercase rounded-[10px] hover:bg-on-night/90 transition-colors cursor-pointer"
             >
               Become a design partner
-            </Link>
-            <Link
-              href="#join"
-              className="inline-flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 bg-ember text-white rounded-[10px] hover:bg-ember/90 transition-colors"
+            </button>
+            <button
+              data-tally-open="jeQVY4"
+              data-tally-layout="modal"
+              data-tally-width="400"
+              data-tally-overlay="1"
+              data-tally-emoji-animation="none"
+              className="inline-flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 bg-ember text-white rounded-[10px] hover:bg-ember/90 transition-colors cursor-pointer"
               aria-label="Get started"
             >
               <ArrowRight className="w-5 h-5" />
-            </Link>
+            </button>
           </div>
         </div>
       </div>

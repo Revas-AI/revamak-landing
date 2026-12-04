@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono, Space_Grotesk, Unbounded } from "next/font/google";
+import Script from "next/script";
 import { LenisProvider } from "@/providers/LenisProvider";
 import "./globals.css";
 
@@ -43,6 +44,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <LenisProvider>
           {children}
         </LenisProvider>
+        <Script
+          src="https://tally.so/widgets/embed.js"
+          strategy="lazyOnload"
+        />
       </body>
     </html>
   );

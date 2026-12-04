@@ -59,12 +59,16 @@ export function Header() {
 
           {/* CTA */}
           <div className="hidden md:block">
-            <Link
-              href="#join"
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-ink text-paper font-mono text-sm font-medium rounded-full hover:bg-ink/90 transition-colors"
+            <button
+              data-tally-open="jeQVY4"
+              data-tally-layout="modal"
+              data-tally-width="400"
+              data-tally-overlay="1"
+              data-tally-emoji-animation="none"
+              className="inline-flex items-center gap-2 px-5 py-2.5 bg-ink text-paper font-mono text-sm font-medium rounded-full hover:bg-ink/90 transition-colors cursor-pointer"
             >
               Join the beta
-            </Link>
+            </button>
           </div>
 
           {/* Mobile Menu Button */}
@@ -112,13 +116,17 @@ export function Header() {
                   {link.label}
                 </Link>
               ))}
-              <Link
-                href="#join"
+              <button
+                data-tally-open="jeQVY4"
+                data-tally-layout="modal"
+                data-tally-width="400"
+                data-tally-overlay="1"
+                data-tally-emoji-animation="none"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="mt-2 px-4 py-3 bg-ink text-paper font-mono text-sm font-medium rounded-lg text-center"
+                className="mt-2 px-4 py-3 bg-ink text-paper font-mono text-sm font-medium rounded-lg text-center cursor-pointer"
               >
                 Join the beta
-              </Link>
+              </button>
             </div>
           </div>
         )}
